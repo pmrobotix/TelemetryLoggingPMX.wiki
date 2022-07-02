@@ -9,6 +9,8 @@ Dans le champs de texte en haut, tapez `remote` pour filtrer l'extension qui nou
 
 ![image](https://user-images.githubusercontent.com/4648588/176995326-bf6dc6d6-925c-4d82-ba48-fe916a1c047b.png)
 
+# Connexion en SSH
+
 Un nouvel onglet du nom de `Remote Explorer` doit être apparu sur la gauche. Cliquez sur le `+` à droite de `SSH TARGETS` pour ajouter le Raspberry Pi. Un invite de commande s'ouvre au centre de la fenêtre et vous demande d'entrer la commande pour se connecter, inscrivez alors:
 ```
 ssh pi@[adresse IP]
@@ -19,6 +21,8 @@ VS Code va demander d’accepter l'emprunte de la connexion, d'entrer le mot de 
 Une fois fait VS Code installe un serveur VS Code dans le dossier `~/.vscode-server`.
 
 ![image](https://user-images.githubusercontent.com/4648588/176995470-f73e78f6-7e5b-4062-a065-ab81679976e3.png)
+
+# Ouvrir le projet
 
 Une fois connecté une nouvelle fenêtre a dû s'ouvrir et il vous faut encore choisir le dossier du projet. Cliquez sur `Open Folder` et naviguez jusqu'au dossier `/opt/pmx`.
 
