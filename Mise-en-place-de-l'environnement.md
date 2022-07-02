@@ -1,4 +1,4 @@
-Cette présente l'installation du système d'exploitation sur un raspberry pi et l'installation des dépendances du projet.
+Cette page présente l'installation du système d'exploitation sur un raspberry pi et l'installation des dépendances du projet.
 
 # Installer le système d'exploitation
 
