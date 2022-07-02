@@ -2,6 +2,7 @@ Cette page présente à titre informatif comment le projet a été initiallement
 Il n'est pas nécessaire de reproduire ces commandes pour cloner le projet sur votre système.
 
 # Dossier du projet
+Le projet est placé dans le dossier `/opt/pmx`. Ce dossier étant souvent utilisé pour installer des applications hors des gestionaires de packet.
 ```
 cd /opt
 sudo mkdir pmx
@@ -47,4 +48,28 @@ npm init # Project name backend, version 1.0.0, description "Backend of the PMX 
 npm install ws
 # Créer le server.js
 # Ajouter le .gitignore
+```
+
+Code d'exemple de `server.js` qui ne fait que ouvrir un serveur de websockets
+```
+const WebSocket = require('ws');
+const server = new WebSocket.Server({
+  port: 8080
+});
+
+let sockets = [];
+server.on('connection', function(socket) {
+  sockets.push(socket);
+
+  // When you receive a message, send that message to every socket.
+  socket.on('message', function(msg) {
+    sockets.forEach(s => s.send(msg));
+  });
+
+  // When a socket closes, or disconnects, remove it from the array.
+  socket.on('close', function() {
+    sockets = sockets.filter(s => s !== socket);
+  });
+});
+
 ```
