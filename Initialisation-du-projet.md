@@ -2,7 +2,7 @@ Cette page présente à titre informatif comment le projet a été initiallement
 Il n'est pas nécessaire de reproduire ces commandes pour cloner le projet sur votre système.
 
 # Dossier du projet
-Le projet est placé dans le dossier `/opt/pmx`. Ce dossier étant souvent utilisé pour installer des applications hors des gestionaires de packet.
+Le projet est placé dans le dossier `/opt/pmx`. Ce dossier étant souvent utilisé pour installer des applications hors des gestionaires de paquets. Il faut bien faire attention à donner les droites à l'utilisateur d'écrire et lire le dossier, ici en le rendant propriétaire.
 ```
 cd /opt
 sudo mkdir pmx
@@ -25,8 +25,8 @@ cd frontend
 ### Démarrer le serveur en mode debug
 ```
 npm start
-# Ctrl+C
 ```
+Faites `Ctrl+C` pour arrêter le serveur.
 
 #### Lancer les tests
 ```
@@ -41,13 +41,14 @@ serve -s build --no-clipboard # Ne copie pas l'adresse dans le presse-papier
 ```
 
 ## Créer le backend, NodeJS pure
+Après avoir exécuté les commandes si-dessous, il faut ajouter un fichier `.gitignore` aussi pour cette partie du projet.
 ```
+cd ..
 mkdir backend
 cd backend
 npm init # Project name backend, version 1.0.0, description "Backend of the PMX telemetry project", entry point "server.js", test "test_server.js"
 npm install ws
 # Créer le server.js
-# Ajouter le .gitignore
 ```
 
 Code d'exemple de `server.js` qui ne fait que ouvrir un serveur de websockets
